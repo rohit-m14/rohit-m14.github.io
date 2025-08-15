@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rohit Muralitharan • Portfolio</title>
+  <meta name="description" content="Portfolio of Rohit Muralitharan — AI/ML researcher focused on multimodal systems, computer vision, causal modelling, diffusion models, stochastic processes, optimization, and distributed learning." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{ --bg:#0b1020; --panel:#121733; --muted:#8ba0c5; --text:#eaf0ff; --accent:#6ea8ff; --accent-2:#a18bff; }
+    *{box-sizing:border-box}
+    html,body{margin:0;height:100%;background:var(--bg);color:var(--text);font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    header{position:sticky;top:0;background:rgba(11,16,32,.7);backdrop-filter:saturate(150%) blur(8px);border-bottom:1px solid rgba(255,255,255,.08);z-index:10}
+    .nav{display:flex;align-items:center;gap:16px;padding:14px 0}
+    .nav .spacer{flex:1}
+    .btn{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:white;border:none;border-radius:999px;padding:10px 16px;font-weight:600;cursor:pointer}
+    .btn.secondary{background:#1b2552}
+    .panel{background:var(--panel);border:1px solid rgba(255,255,255,.06);border-radius:16px;padding:18px}
+    .grid{display:grid;gap:18px}
+    .grid.cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .grid.cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+    @media (max-width:900px){.grid.cols-3{grid-template-columns:1fr 1fr}.grid.cols-2{grid-template-columns:1fr}}
+    h1{font-size:28px;margin:0 0 8px}
+    h2{font-size:22px;margin:0 0 12px}
+    h3{font-size:16px;margin:0 0 8px;color:var(--muted)}
+    .muted{color:var(--muted)}
+    .tag{display:inline-block;padding:4px 10px;border:1px solid rgba(255,255,255,.12);border-radius:999px;font-size:12px;color:#cfe0ff}
+    .hero{display:grid;grid-template-columns:140px 1fr;gap:20px;align-items:center}
+    .avatar{width:120px;height:120px;border-radius:16px;object-fit:cover;border:2px solid rgba(255,255,255,.15)}
+    .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+    .list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+    .project{display:flex;flex-direction:column;gap:8px}
+    .project a.title, .project .title{font-weight:700}
+    .footer{margin-top:32px;padding:18px 0;color:#9fb1d8;border-top:1px solid rgba(255,255,255,.08)}
+    details{background:rgba(255,255,255,.03);border-radius:12px;padding:12px;border:1px dashed rgba(255,255,255,.08)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <strong>Rohit Muralitharan</strong>
+      <span class="spacer"></span>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <a href="#resume" class="btn">View Resume</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO / ABOUT -->
+    <section class="panel" id="about">
+      <div class="hero">
+        <img src="assets/profile.jpg" alt="Rohit portrait" class="avatar"/>
+        <div>
+          <h1>Hi, I’m Rohit 👋</h1>
+          <p class="muted">
+            I’m an AI researcher and engineer focused on building intelligent, real‑world systems that bring together
+            <strong>LLMs</strong>, <strong>Computer Vision</strong>, <strong>Causal Modelling</strong>,
+            <strong>Generative AI</strong>, <strong>Stochastic Processes</strong>, <strong>Optimization</strong>,
+            <strong>Score Matching & Diffusion Models</strong>, and <strong>Distributed Learning</strong>.
+            I blend theory with practical deployment to create scalable multimodal architectures that reason over text, code,
+            images, and structured data.
+          </p>
+          <div class="actions">
+            <a class="btn secondary" href="https://www.linkedin.com/in/rohit-m-767624147/" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn secondary" href="https://github.com/rohit-m14" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn" id="resumeBtn" href="resume.pdf" target="_blank" rel="noopener">Open Resume (PDF)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="grid cols-3" id="contact" style="margin-top:18px">
+      <div class="panel">
+        <h2>Contact</h2>
+        <ul class="list">
+          <li><strong>Phone:</strong> <a href="tel:+16108646447">+1&nbsp;610‑864‑6447</a></li>
+          <li><strong>Email:</strong> <a href="mailto:rohitmuralitharan97@gmail.com">rohitmuralitharan97@gmail.com</a></li>
+          <li><strong>Affiliation:</strong> Co‑founder & Head of AI at <a href="https://www.heuristiclabs.ai/" target="_blank" rel="noopener">Heuristic Labs</a></li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h2>Focus</h2>
+        <div class="list">
+          <span class="tag">Multimodal LLMs</span>
+          <span class="tag">Computer Vision</span>
+          <span class="tag">Causal Modelling</span>
+          <span class="tag">Stochastic Processes</span>
+          <span class="tag">Optimization</span>
+          <span class="tag">Score Matching & Diffusion</span>
+          <span class="tag">Distributed Learning</span>
+        </div>
+      </div>
+      <div class="panel" id="resume">
+        <h2>Resume</h2>
+        <p class="muted">Keep <code>resume.pdf</code> in the site root. The button above opens it in a new tab.</p>
+        <a class="btn" href="resume.pdf" target="_blank" rel="noopener">View / Download</a>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="panel" id="projects" style="margin-top:18px">
+      <h2>Projects</h2>
+      <div class="grid cols-3" style="margin-top:10px">
+
+        <div class="project">
+          <a class="title" href="http://34.29.76.114:5173/" target="_blank" rel="noopener">Code Graph</a>
+          <p class="muted">Interactive code-base explorer that constructs and navigates a graph of modules, files, and symbol dependencies; supports semantic search, cross-repo reasoning, and impact analysis.</p>
+        </div>
+
+        <div class="project">
+          <span class="title">DocuChat</span>
+          <p class="muted">Document-centric conversational AI with multimodal parsing and RAG using Gemini. Upload PDFs/images, preview inline, and ask context-aware questions with persistent history.</p>
+        </div>
+
+        <div class="project">
+          <a class="title" href="https://github.com/rohit-m14/multi-agent-multimodal-llm" target="_blank" rel="noopener">Multi‑Agent Multimodal LLM</a>
+          <p class="muted">Specialized agents (perception, planning, execution) coordinate via shared memory and emergent communication for multi-document QA and grounded tasks.</p>
+        </div>
+
+        <div class="project">
+          <a class="title" href="https://github.com/rohit-m14/robust-multimodal-rl" target="_blank" rel="noopener">Robust Multimodal RL</a>
+          <p class="muted">Diffusion imagination rollouts, federated training, submodular selection, and adversarial robustness for reliable control under shift.</p>
+        </div>
+
+        <div class="project">
+          <a class="title" href="https://github.com/rohit-m14/cross-modal-mae-diffusion" target="_blank" rel="noopener">Cross‑Modal MAE + Diffusion</a>
+          <p class="muted">MAE/DINOv2 pretraining with latent diffusion for conditional generation across modalities.</p>
+        </div>
+
+        <div class="project">
+          <a class="title" href="https://github.com/rohit-m14/Graphormer-GraphMAE" target="_blank" rel="noopener">Graphormer • GraphMAE</a>
+          <p class="muted">Graph Transformer with GraphMAE generative pretraining; transferable graph representations for OGB tasks.</p>
+        </div>
+
+        <div class="project">
+          <a class="title" href="https://github.com/rohit-m14/SAM-DINOv2-Adapter" target="_blank" rel="noopener">SAM‑DINOv2 Adapter</a>
+          <p class="muted">Few‑shot segmentation & anomaly detection using adapters over SAM, Mask2Former, and DINOv2.</p>
+        </div>
+
+        <div class="project">
+          <a class="title" href="https://github.com/rohit-m14/Contet-Recognition" target="_blank" rel="noopener">Content Recognition</a>
+          <p class="muted">LLM‑augmented query understanding → MPNet+LoRA → PCA+FAISS indexing → ranking for recommendations.</p>
+        </div>
+
+        <div class="project">
+          <a class="title" href="https://github.com/rohit-m14/Twitter-Topic-Modelling" target="_blank" rel="noopener">Twitter Topic Modelling</a>
+          <p class="muted">Unsupervised topic discovery & event‑linked sentiment analysis on COVID‑19 tweets.</p>
+        </div>
+
+        <div class="project">
+          <a class="title" href="https://github.com/rohit-m14/Speech-Emotion-Recognition" target="_blank" rel="noopener">Speech Emotion Recognition</a>
+          <p class="muted">Pipeline for inferring emotions from speech signals with configurable datasets and models.</p>
+        </div>
+
+        <div class="project">
+          <a class="title" href="https://github.com/rohit-m14/Crypto-currency-price-prediction" target="_blank" rel="noopener">Crypto Price Prediction</a>
+          <p class="muted">Forecasting BTC/ETH/ADA using search traffic and market time series; daily/monthly preprocessing.</p>
+        </div>
+
+        <div class="project">
+          <a class="title" href="https://github.com/rohit-m14/Image_colorization" target="_blank" rel="noopener">Image Colorization</a>
+          <p class="muted">PyTorch starter to colorize grayscale images (MSE/BCE losses); CUDA/CPU support.</p>
+        </div>
+
+        <div class="project">
+          <a class="title" href="https://github.com/rohit-m14/Career_Connect" target="_blank" rel="noopener">Career Connect</a>
+          <p class="muted">Maps resumes to job portfolios and computes a matching score with explainable factors.</p>
+        </div>
+
+        <div class="project">
+          <a class="title" href="https://github.com/rohit-m14/DocuStruct" target="_blank" rel="noopener">DocuStruct</a>
+          <p class="muted">Streamlit app to extract structured fields from PDFs/PNGs to JSON/CSV with a preview UI.</p>
+        </div>
+
+        <div class="project">
+          <a class="title" href="https://github.com/rohit-m14/AI-Assistant" target="_blank" rel="noopener">AI‑Assistant</a>
+          <p class="muted">General assistant experiments exploring RAG, tool use, and light eval of model behaviors.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <div class="footer">
+      © <span id="y"></span> Rohit Muralitharan •
+      <a href="https://www.linkedin.com/in/rohit-m-767624147/" target="_blank" rel="noopener">LinkedIn</a> •
+      <a href="https://github.com/rohit-m14" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </main>
+
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
